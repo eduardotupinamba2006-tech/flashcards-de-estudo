@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #396afc, #2948ff); padding: 20px; }
+.card { background: #fff; width: 100%; max-width: 460px; border-radius: 16px; padding: 30px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+h1 { color: #2948ff; margin-bottom: 6px; font-size: 20px; }
+.counter { color: #999; font-size: 13px; margin-bottom: 16px; }
+.flashcard { perspective: 1000px; height: 200px; margin-bottom: 8px; cursor: pointer; }
+.flashcard-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s; transform-style: preserve-3d; }
+.flashcard-inner.flipped { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; border-radius: 12px; backface-visibility: hidden; font-size: 18px; font-weight: bold; }
+.front { background: #eef1ff; color: #2948ff; }
+.back { background: #2948ff; color: #fff; transform: rotateY(180deg); }
+.hint { color: #aaa; font-size: 12px; margin-bottom: 16px; }
+.controls { display: flex; gap: 8px; margin-bottom: 24px; }
+.controls button { flex: 1; padding: 10px; border: none; border-radius: 8px; background: #eee; color: #333; cursor: pointer; font-size: 13px; }
+.controls button:hover { background: #e0e0e0; }
+.manage { border-top: 2px dashed #eee; padding-top: 16px; text-align: left; }
+.manage h3 { font-size: 13px; color: #666; margin-bottom: 10px; }
+.add-row { display: flex; gap: 6px; }
+.add-row input { flex: 1; padding: 10px; border: 2px solid #eee; border-radius: 8px; font-size: 13px; outline: none; }
+.add-row input:focus { border-color: #2948ff; }
+.add-row button { padding: 10px 14px; border: none; border-radius: 8px; background: #2948ff; color: #fff; font-weight: bold; cursor: pointer; }

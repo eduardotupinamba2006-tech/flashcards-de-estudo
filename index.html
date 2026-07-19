@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcards de Estudo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Flashcards de Estudo</h1>
+    <p id="counter" class="counter"></p>
+
+    <div class="flashcard" id="flashcard">
+      <div class="flashcard-inner" id="flashcard-inner">
+        <div class="face front" id="face-front"></div>
+        <div class="face back" id="face-back"></div>
+      </div>
+    </div>
+    <p class="hint">Clique no cartão para virar</p>
+
+    <div class="controls">
+      <button id="prev">◀ Anterior</button>
+      <button id="shuffle">🔀 Embaralhar</button>
+      <button id="next">Próximo ▶</button>
+    </div>
+
+    <div class="manage">
+      <h3>Adicionar cartão</h3>
+      <div class="add-row">
+        <input type="text" id="question" placeholder="Pergunta / Termo">
+        <input type="text" id="answer" placeholder="Resposta / Definição">
+        <button id="add">Adicionar</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
